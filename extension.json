@@ -1,0 +1,64 @@
+{
+  "id": "kill-process",
+  "name": "Kill Process",
+  "version": "1.0.0",
+  "description": "Find the processes that use the most CPU or memory, and end or restart them.",
+  "author": { "name": "tlhc", "github": "tlhc" },
+  "categories": ["system"],
+  "icon": "assets/icon.png",
+  "permissions": ["process-control"],
+  "preferences": [
+    {
+      "name": "refresh",
+      "title": "Refresh every",
+      "type": "dropdown",
+      "options": ["1 second", "3 seconds", "5 seconds", "10 seconds", "Never"],
+      "default": "3 seconds"
+    },
+    {
+      "name": "after-killing",
+      "title": "After killing",
+      "type": "dropdown",
+      "options": ["Close Tinycast", "Go back to the launcher", "Clear the search", "Keep the search"],
+      "default": "Close Tinycast"
+    },
+    {
+      "name": "search-paths",
+      "title": "Search in paths",
+      "type": "checkbox",
+      "default": false
+    },
+    {
+      "name": "search-pids",
+      "title": "Search in process IDs",
+      "type": "checkbox",
+      "default": false
+    },
+    {
+      "name": "apps-first",
+      "title": "List apps before other processes",
+      "type": "checkbox",
+      "default": false
+    },
+    {
+      "name": "show-pids",
+      "title": "Show process IDs",
+      "type": "checkbox",
+      "default": false
+    },
+    {
+      "name": "show-paths",
+      "title": "Show paths",
+      "type": "checkbox",
+      "default": false
+    }
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Kill Process",
+      "mode": "view",
+      "keywords": ["end", "quit", "stop", "terminate", "restart", "task", "activity", "cpu", "memory"]
+    }
+  ]
+}

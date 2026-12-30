@@ -1,3 +1,4 @@
+import AppKit
 import Foundation
 import Testing
 
@@ -291,7 +292,8 @@ import Testing
             .deletingLastPathComponent().deletingLastPathComponent()
         let manifest = try ExtensionManifest.validated(from: Data(contentsOf: root.appending(path: "extension.json")))
         #expect(manifest.id == "kill-process")
-        #expect(FileManager.default.fileExists(atPath: root.appending(path: manifest.icon).path))
+        let symbol = try #require(manifest.icon.symbol)
+        #expect(NSImage(systemSymbolName: symbol, accessibilityDescription: nil) != nil)
     }
 }
 

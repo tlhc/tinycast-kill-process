@@ -1,11 +1,11 @@
 {
   "id": "kill-process",
   "name": "Kill Process",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Find the processes that use the most CPU or memory, and end or restart them.",
   "author": { "name": "tlhc", "github": "tlhc" },
   "categories": ["system"],
-  "icon": "assets/icon.png",
+  "icon": { "symbol": "xmark.octagon", "tint": "red" },
   "permissions": ["process-control"],
   "preferences": [
     {
